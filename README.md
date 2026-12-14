@@ -42,6 +42,6 @@ Du kannst das Projekt kostenlos oder auf deinem eigenen Server bereitstellen. Wi
 - Prüfe die Konfiguration vor dem Deploy sorgfältig
 - Teste die Anwendung lokal, bevor du sie öffentlich bereitstellst
 
-## Fazit
+## Einsatz
 
 Dieses Projekt ist flexibel einsetzbar und eignet sich ideal, um eine personalisierte Wahl-o-mat-Version für deine Region oder deinen Zweck zu erstellen. Mit ein wenig Anpassung kannst du es problemlos an deine Bedürfnisse anpassen und selbst hosten.
