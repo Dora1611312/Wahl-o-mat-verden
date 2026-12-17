@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://womv.links-verden.de/sitemap.xml
